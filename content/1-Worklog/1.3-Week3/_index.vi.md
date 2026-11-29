@@ -3,7 +3,7 @@ title: "Worklog Tuần 3"
 date: 2026-10-02
 weight: 1
 chapter: false
-pre: " <b> 1.3. </b> "
+pre: " <b> 3. </b> "
 ---
 
 ### Mục tiêu tuần 3:

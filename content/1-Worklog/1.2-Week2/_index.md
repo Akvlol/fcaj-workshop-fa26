@@ -3,7 +3,7 @@ title: "Week 2 Worklog"
 date: 2024-09-25
 weight: 1
 chapter: false
-pre: " <b> 1.2. </b> "
+pre: " <b> 2. </b> "
 ---
 
 ### Week 2 Objectives:

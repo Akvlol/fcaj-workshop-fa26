@@ -132,4 +132,4 @@ Bài viết này được tổng hợp và phát triển dựa trên các tài l
   https://docs.aws.amazon.com/amplify/latest/userguide/build-settings.html
 
 ### Link bài blog:
-https://web.facebook.com/groups/awsstudygroupfcj/permalink/2341800933251532/?rdid=qgDeCqz5pDsK8buV#
+https://web.facebook.com/groups/awsstudygroupfcj/permalink/2341800933251532/

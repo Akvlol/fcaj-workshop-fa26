@@ -134,4 +134,4 @@ This blog post was compiled and developed based on official AWS documentation:
 
 ### Blog Post Link:
 
-https://web.facebook.com/groups/awsstudygroupfcj/permalink/2341800933251532/?rdid=qgDeCqz5pDsK8buV#
+https://web.facebook.com/groups/awsstudygroupfcj/permalink/2341800933251532/

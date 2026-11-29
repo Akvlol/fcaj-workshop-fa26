@@ -107,7 +107,7 @@ After attending the event, I:
 ## 4. Event Photos
 
 My participation in the event:
-![My participation in the event](../../images/4-Event/E3-Photo.jpg)
+![My participation in the event](../../images/4-Event/E3-Photo.png)
 
 Other event photos:
 ![AgentCore Lifecycle](../../images/4-Event/E3-first.jpg)

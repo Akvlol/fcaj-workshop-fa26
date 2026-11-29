@@ -94,7 +94,7 @@ After attending the event, I:
 
 ## 4. Event Photos
 
-![My participation in the event](../../images/4-Event/E2-photo.jpg)
+![My participation in the event](../../images/4-Event/E2-Photo.jpg)
 
 ![Watching the speakers through the live broadcast from Hanoi](../../images/4-Event/E2-TV.jpg)
 

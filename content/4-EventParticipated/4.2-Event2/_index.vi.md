@@ -94,7 +94,7 @@ Sau khi tham gia sự kiện, tôi đã:
 
 ## 4. Một số hình ảnh tại sự kiện
 
-![Tôi trong sự kiện](../../../images/4-Event/E2-photo.jpg)
+![Tôi trong sự kiện](../../../images/4-Event/E2-Photo.jpg)
 
 ![Xem diễn giả được phát trực tiếp tại Hà Nội](../../../images/4-Event/E2-TV.jpg)
 

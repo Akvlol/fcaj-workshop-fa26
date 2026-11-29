@@ -107,7 +107,7 @@ Sau khi tham gia sự kiện, tôi đã:
 ## 4. Một số hình ảnh tại sự kiện
 
 Tôi trong sự kiện:
-![Tôi trong sự kiện](../../../images/4-Event/E3-Photo.jpg)
+![Tôi trong sự kiện](../../../images/4-Event/E3-Photo.png)
 
 Các hình ảnh khác:
 ![AgentCore Lifecycle](../../../images/4-Event/E3-first.jpg)

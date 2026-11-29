@@ -94,9 +94,9 @@ After attending the event, I:
 
 ## 4. Event Photos
 
-![My participation in the event](../../../images/4-Event/E2-photo.jpg)
+![My participation in the event](../../images/4-Event/E2-photo.jpg)
 
-![Watching the speakers through the live broadcast from Hanoi](../../../images/4-Event/E2-TV.jpg)
+![Watching the speakers through the live broadcast from Hanoi](../../images/4-Event/E2-TV.jpg)
 
 Through this event, I realized that building a system on AWS is not simply about combining services to meet functional requirements. It also requires careful consideration of security, performance, cost, and scalability.
 

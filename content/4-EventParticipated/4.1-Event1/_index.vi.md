@@ -11,7 +11,7 @@ pre: " <b> 4.1. </b> "
 ## 1. Thông tin sự kiện
 
 - **Tên sự kiện:** Buildrathon Kickoff: Code the Future with CMC Global
-- **Thời gian:** 09:00 - 11:20, ngày 26/09/2026
+- **Thời gian:** 09:00 - 12:00, ngày 26/09/2026
 - **Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
 - **Vai trò:** Người tham dự
 

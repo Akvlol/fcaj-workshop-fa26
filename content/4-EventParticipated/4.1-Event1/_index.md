@@ -11,7 +11,7 @@ pre: " <b> 4.1. </b> "
 ## 1. Event Information
 
 - **Event name:** Buildrathon Kickoff: Code the Future with CMC Global
-- **Time:** 09:00 - 11:20, September 26, 2026
+- **Time:** 09:00 - 12:00, September 26, 2026
 - **Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Sai Gon Ward, Ho Chi Minh City
 - **Role:** Participant
 

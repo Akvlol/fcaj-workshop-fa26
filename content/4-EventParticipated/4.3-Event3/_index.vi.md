@@ -1,125 +1,117 @@
 ---
-title: "Event 1"
-date: 2024-01-01
-weight: 1
+title: "Event 3"
+date: 2026-XX-XX
+weight: 3
 chapter: false
-pre: " <b> 4.1. </b> "
+pre: " <b> 4.3. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# AWS FCAJ COMMUNITY MEETUP
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+## 1. Thông tin sự kiện
 
-### Mục Đích Của Sự Kiện
+- **Tên sự kiện:** AWS FCAJ Community Meetup
+- **Thời gian:** 09:00 - 12:00, ngày 24/10/2026
+- **Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
+- **Vai trò:** Người tham dự
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+## 2. Nội dung và hoạt động chính
 
-### Danh Sách Diễn Giả
+Sự kiện là buổi chia sẻ kiến thức kỹ thuật trong cộng đồng First Cloud AI Journey (FCAJ), tập trung vào các ứng dụng của AI, bảo mật và quản lý tài nguyên trên AWS.
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+Thông qua các bài trình bày, những người tham dự được tiếp cận các kiến trúc hệ thống thực tế, những khó khăn trong quá trình triển khai và kinh nghiệm giải quyết vấn đề từ các kỹ sư đang làm việc trong ngành.
 
-### Nội Dung Nổi Bật
+### 2.1. Amazon Bedrock AgentCore
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+Diễn giả giới thiệu Amazon Bedrock AgentCore, một nền tảng hỗ trợ xây dựng, triển khai và vận hành AI Agent trên AWS.
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+Các thành phần chính được giới thiệu bao gồm:
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+- **Runtime:** Môi trường thực thi AI Agent.
+- **Memory:** Lưu trữ và duy trì ngữ cảnh tương tác.
+- **Gateway:** Kết nối AI Agent với các công cụ và API.
+- **Identity:** Quản lý danh tính và quyền truy cập.
+- **Observability:** Theo dõi hoạt động và hiệu suất của AI Agent.
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+Phần trình bày cũng đi sâu vào cơ chế bộ nhớ ngắn hạn (Short-term Memory) và bộ nhớ dài hạn (Long-term Memory), giúp AI Agent ghi nhớ thông tin và duy trì ngữ cảnh qua nhiều lần tương tác.
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+Qua nội dung này, tôi hiểu thêm về những thành phần cần thiết để đưa một AI Agent vào môi trường thực tế.
 
-#### Domain-Driven Design (DDD)
+### 2.2. Securing Your Web Apps With AWS Security Agent
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+Phần chia sẻ này tập trung vào việc ứng dụng AI trong quá trình đánh giá và kiểm tra bảo mật ứng dụng web.
 
-#### Event-Driven Architecture
+Diễn giả giới thiệu ba chức năng chính của AWS Security Agent:
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+- **Design Security Review:** Đánh giá bảo mật ngay từ giai đoạn thiết kế kiến trúc.
+- **Code Security Review:** Hỗ trợ phát hiện các vấn đề bảo mật trong mã nguồn và đề xuất phương án khắc phục.
+- **Automated Pentesting:** Hỗ trợ kiểm thử bảo mật tự động trong môi trường được cấp phép.
 
-#### Compute Evolution
+Bên cạnh những lợi ích, diễn giả cũng phân tích các hạn chế của công cụ, đặc biệt là khả năng phát hiện lỗi logic nghiệp vụ, xử lý các cơ chế xác thực phức tạp và kiểm soát chi phí.
 
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
+Đây là phần tôi đặc biệt quan tâm vì có liên quan trực tiếp đến chuyên ngành An toàn thông tin mà tôi đang theo học.
 
-#### Amazon Q Developer
+Qua phần chia sẻ, tôi nhận thấy AI có thể hỗ trợ nâng cao hiệu quả kiểm tra bảo mật, nhưng vẫn cần sự tham gia và đánh giá của con người.
 
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+### 2.3. AWS Resource Access Manager (RAM)
 
-### Những Gì Học Được
+Nội dung tiếp theo giới thiệu AWS Resource Access Manager, dịch vụ cho phép chia sẻ tài nguyên giữa nhiều tài khoản AWS mà không cần tạo lại các tài nguyên giống nhau.
 
-#### Tư Duy Thiết Kế
+Diễn giả phân tích những khó khăn khi quản lý hệ thống Multi-account, chẳng hạn như:
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
+- Trùng lặp tài nguyên giữa các tài khoản.
+- Khó khăn trong việc quản lý quyền truy cập.
+- Gia tăng chi phí và độ phức tạp khi vận hành.
 
-#### Kiến Trúc Kỹ Thuật
+AWS RAM giúp giải quyết những vấn đề này thông qua cơ chế chia sẻ tài nguyên tập trung, kết hợp với AWS Organizations, IAM Policies và Service Control Policies (SCP).
 
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
+Ngoài ra, phần trình bày cũng đề cập đến Managed Permissions, sự khác biệt giữa Region và Availability Zone ID, cũng như việc áp dụng nguyên tắc Least Privilege trong môi trường nhiều tài khoản.
 
-#### Chiến Lược Hiện Đại Hóa
+### 2.4. Xây dựng Voice AI Agent trên AWS
 
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
+Một nội dung nổi bật khác là việc xây dựng hệ thống AI giao tiếp bằng giọng nói để phục vụ các trung tâm chăm sóc khách hàng.
 
-### Ứng Dụng Vào Công Việc
+Diễn giả giới thiệu ba phương pháp xây dựng Voice Agent:
 
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
+- **Cascade:** Kết hợp nhận dạng giọng nói, mô hình ngôn ngữ và tổng hợp giọng nói.
+- **Speech-to-Speech:** Xử lý trực tiếp âm thanh đầu vào và tạo phản hồi bằng giọng nói.
+- **Full Duplex:** Hỗ trợ quá trình tương tác hai chiều diễn ra tự nhiên hơn.
 
-### Trải nghiệm trong event
+Bài trình bày còn giới thiệu kiến trúc xử lý cuộc gọi trên AWS, sử dụng các thành phần như Amazon EC2, Amazon EKS, Amazon S3 và Amazon Bedrock.
 
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
+Các vấn đề thực tế được đề cập bao gồm độ trễ phản hồi, khả năng nhận diện tiếng Việt, cách xử lý dữ liệu giọng nói và bảo mật thông tin khách hàng.
 
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
+Thông qua phần này, tôi hiểu rằng việc xây dựng Voice AI Agent không chỉ phụ thuộc vào mô hình AI mà còn cần tối ưu toàn bộ quá trình xử lý âm thanh và cơ sở hạ tầng.
 
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
+### 2.5. Giới thiệu Kiro Crew
 
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
+Sự kiện cũng giới thiệu Kiro Crew, một giải pháp AI hỗ trợ quá trình làm việc và phát triển phần mềm.
 
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
+Nội dung này giúp tôi tiếp cận thêm một hướng ứng dụng AI trong công việc của lập trình viên, từ việc hỗ trợ xử lý các tác vụ đến nâng cao hiệu suất làm việc.
 
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
+## 3. Kết quả và giá trị đạt được
 
-#### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+Sau khi tham gia sự kiện, tôi đã:
+
+- Hiểu thêm về kiến trúc và cơ chế hoạt động của Amazon Bedrock AgentCore.
+- Nắm được sự khác biệt giữa Short-term Memory và Long-term Memory trong AI Agent.
+- Tiếp cận các phương pháp ứng dụng AI vào quá trình đánh giá bảo mật phần mềm.
+- Hiểu thêm về cách chia sẻ tài nguyên và quản lý quyền trong môi trường AWS Multi-account.
+- Củng cố kiến thức về IAM, SCP và nguyên tắc Least Privilege.
+- Hiểu được các phương pháp xây dựng Voice AI Agent và những khó khăn khi triển khai thực tế.
+- Có thêm kiến thức về việc tối ưu hiệu suất, chi phí và bảo mật hệ thống trên AWS.
+- Tiếp cận thêm các công cụ AI hỗ trợ phát triển phần mềm.
+- Rèn luyện khả năng lắng nghe và tiếp nhận kiến thức kỹ thuật từ các diễn giả.
+- Có thêm cơ hội học hỏi kinh nghiệm từ cộng đồng AWS.
+
+## 4. Một số hình ảnh tại sự kiện
+
+Tôi trong sự kiện:
+![Tôi trong sự kiện](../../../images/4-Event/E3-Photo.jpg)
+
+Các hình ảnh khác:
+![AgentCore Lifecycle](../../../images/4-Event/E3-first.jpg)
+![Anatomy of AI voice calling](../../../images/4-Event/E3-anatomy.jpg)
+![Architecture](../../../images/4-Event/E3-1.jpg)
+
+Qua sự kiện này, tôi có thêm nhiều kiến thức thực tế về AI và bảo mật trên AWS. Đặc biệt, những chia sẻ về AWS Security Agent và AWS Resource Access Manager giúp tôi mở rộng kiến thức liên quan đến chuyên ngành của mình.

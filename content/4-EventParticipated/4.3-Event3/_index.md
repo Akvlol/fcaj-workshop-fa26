@@ -1,126 +1,117 @@
 ---
-title: "Event 1"
-date: 2024-01-01
-weight: 1
+title: "Event 3"
+date: 2026-10-24
+weight: 3
 chapter: false
-pre: " <b> 4.1. </b> "
+pre: " <b> 4.3. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+# AWS FCAJ COMMUNITY MEETUP
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+## 1. Event Information
 
-### Event Objectives
+- **Event name:** AWS FCAJ Community Meetup
+- **Time:** 09:00 - 12:00, October 24, 2026
+- **Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Sai Gon Ward, Ho Chi Minh City
+- **Role:** Participant
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+## 2. Event Content and Main Activities
 
-### Speakers
+The event was a technical knowledge-sharing session within the First Cloud AI Journey (FCAJ) community, focusing on AI applications, security, and resource management on AWS.
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+Through the presentations, participants were introduced to real-world system architectures, implementation challenges, and problem-solving experiences shared by engineers working in the industry.
 
-### Key Highlights
+### 2.1. Amazon Bedrock AgentCore
 
-#### Identifying the drawbacks of legacy application architecture
+The speaker introduced Amazon Bedrock AgentCore, a platform that supports the development, deployment, and operation of AI Agents on AWS.
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+The main components introduced included:
 
-#### Transitioning to modern application architecture – Microservices
+- **Runtime:** An execution environment for AI Agents.
+- **Memory:** Stores and maintains interaction context.
+- **Gateway:** Connects AI Agents with tools and APIs.
+- **Identity:** Manages identities and access permissions.
+- **Observability:** Monitors AI Agent activities and performance.
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+The presentation also explored Short-term Memory and Long-term Memory mechanisms, which allow AI Agents to remember information and maintain context across multiple interactions.
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+Through this session, I gained a better understanding of the components required to deploy an AI Agent in a real-world environment.
 
-#### Domain-Driven Design (DDD)
+### 2.2. Securing Your Web Apps With AWS Security Agent
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+This session focused on applying AI to the security assessment and testing of web applications.
 
-#### Event-Driven Architecture
+The speaker introduced three main capabilities of AWS Security Agent:
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+- **Design Security Review:** Evaluates security from the architecture design stage.
+- **Code Security Review:** Helps identify security issues in source code and recommends remediation solutions.
+- **Automated Pentesting:** Supports automated security testing in authorized environments.
 
-#### Compute Evolution
+In addition to its benefits, the speaker discussed the limitations of the tool, particularly in detecting business logic vulnerabilities, handling complex authentication mechanisms, and managing costs.
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+I was particularly interested in this session because it is directly related to my major in Information Security.
 
-#### Amazon Q Developer
+Through this session, I realized that AI can improve the efficiency of security testing, but human involvement and evaluation are still necessary.
 
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+### 2.3. AWS Resource Access Manager (RAM)
 
-### Key Takeaways
+The next session introduced AWS Resource Access Manager, a service that allows resources to be shared across multiple AWS accounts without recreating identical resources.
 
-#### Design Mindset
+The speaker explained several challenges in managing multi-account environments, such as:
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+- Resource duplication across accounts.
+- Difficulties in managing access permissions.
+- Increased operational costs and complexity.
 
-#### Technical Architecture
+AWS RAM helps address these challenges through centralized resource sharing, combined with AWS Organizations, IAM Policies, and Service Control Policies (SCPs).
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+The presentation also covered Managed Permissions, the differences between Regions and Availability Zone IDs, and the application of the Principle of Least Privilege in multi-account environments.
 
-#### Modernization Strategy
+### 2.4. Building Voice AI Agents on AWS
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+Another highlight of the event was the development of voice-based AI systems for customer service centers.
 
-### Applying to Work
+The speaker introduced three approaches to building Voice Agents:
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- **Cascade:** Combines speech recognition, language models, and speech synthesis.
+- **Speech-to-Speech:** Directly processes audio input and generates voice responses.
+- **Full Duplex:** Supports more natural two-way voice interactions.
 
-### Event Experience
+The presentation also introduced a call-processing architecture on AWS, using services such as Amazon EC2, Amazon EKS, Amazon S3, and Amazon Bedrock.
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Practical challenges discussed included response latency, Vietnamese speech recognition, voice data processing, and customer information security.
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+Through this session, I understood that building a Voice AI Agent depends not only on the AI model but also on optimizing the entire audio processing pipeline and supporting infrastructure.
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+### 2.5. Introduction to Kiro Crew
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+The event also introduced Kiro Crew, an AI solution designed to support software development workflows.
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+This session helped me explore another application of AI in developers' daily work, from assisting with tasks to improving overall productivity.
 
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+## 3. Outcomes and Key Takeaways
 
-#### Some event photos
-*Add your event photos here*  
+After attending the event, I:
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+- Gained a better understanding of the architecture and operating mechanisms of Amazon Bedrock AgentCore.
+- Understood the differences between Short-term Memory and Long-term Memory in AI Agents.
+- Learned about approaches to applying AI in software security assessments.
+- Gained additional knowledge about resource sharing and access management in AWS multi-account environments.
+- Strengthened my understanding of IAM, SCPs, and the Principle of Least Privilege.
+- Learned about different approaches to building Voice AI Agents and their practical implementation challenges.
+- Acquired additional knowledge about performance optimization, cost management, and system security on AWS.
+- Explored additional AI tools that support software development.
+- Improved my listening skills and ability to absorb technical knowledge from the speakers.
+- Had more opportunities to learn from the experiences of the AWS community.
+
+## 4. Event Photos
+
+My participation in the event:
+![My participation in the event](../../images/4-Event/E3-Photo.jpg)
+
+Other event photos:
+![AgentCore Lifecycle](../../images/4-Event/E3-first.jpg)
+![Anatomy of AI Voice Calling](../../images/4-Event/E3-anatomy.jpg)
+![Architecture](../../images/4-Event/E3-1.jpg)
+
+Through this event, I gained more practical knowledge about AI and security on AWS. In particular, the sessions on AWS Security Agent and AWS Resource Access Manager helped me expand my knowledge in areas related to my major.

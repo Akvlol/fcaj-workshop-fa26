@@ -19,7 +19,7 @@ pre: " <b> 1.8. </b> "
 | 2   | - Tạo Lambda, thiết lập method API Gateway và phân quyền theo nhóm Lễ tân (Quản lý truy cập của khách) <br> - Test chức năng đăng nhập | 02/11/2026   | 02/11/2026      |
 | 3   | - Tạo Lambda cho phép khách chủ động đặt món <br> - Triển khai flow của nhóm người dùng Bếp | 03/11/2026   | 03/11/2026      |
 | 4   | - Nghiên cứu, điều chỉnh luồng logic nghiệp vụ cho nhóm người dùng Bếp | 04/11/2026   | 04/11/2026      |
-| 5   | - Tìm hiểu, điều chỉnh các Lambda để xử lý các trường hợp tương tác giữa Bếp và Khách hàng: <br> Xung đột yêu cầu <br> + Phân chia tài nguyên <br> + Từ chối tự động <br> + ... | 05/11/2026   | 05/11/2026      |
+| 5   | - Tìm hiểu, điều chỉnh các Lambda để xử lý các trường hợp tương tác giữa Bếp và Khách hàng: <br> - Xung đột yêu cầu <br> + Phân chia tài nguyên <br> + Từ chối tự động <br> + ... | 05/11/2026   | 05/11/2026      |
 | 6   | - Tiếp tục điều chỉnh các Lambda <br> - Update giao diện để test các chức năng mới | 06/11/2026   | 06/11/2026      |
 
 ### Kết quả đạt được tuần 8:

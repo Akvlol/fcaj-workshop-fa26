@@ -1,57 +1,33 @@
 ---
 title: "Week 6 Worklog"
-date: 2024-01-01
+date: 2026-10-23
 weight: 1
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 6 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Research and refine the business model and API endpoints of the project.
+* Gain a deeper understanding of DynamoDB and data querying methods.
+* Practice integrating CloudFront, S3, API Gateway, Lambda, and DynamoDB.
+* Understand how to configure Lambda permissions when interacting with DynamoDB.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Tasks completed this week:
 
+| Day | Tasks | Start Date | Completion Date | References |
+| --- | --- | --- | --- | --- |
+| 2 | - Research the real-world business processes of the project <br> - Redesign the API endpoints for the project | 19/10/2026 | 19/10/2026 | |
+| 3 | - Explore DynamoDB in greater depth <br> - Create a table containing multiple items and test data queries | 20/10/2026 | 20/10/2026 | |
+| 4 | - Build a small web application for writing data to DynamoDB to test the integration of CloudFront, S3, API Gateway, Lambda, and DynamoDB | 21/10/2026 | 23/10/2026 | |
+| 5 | - Write Lambda function code <br> - Learn how to configure Lambda permissions <br> - Set up DynamoDB to test Lambda write permissions | 21/10/2026 | 23/10/2026 | |
+| 6 | - Build the frontend <br> - Test Lambda read permissions <br> - Test writing data to DynamoDB directly through the web interface | 21/10/2026 | 23/10/2026 | |
 
 ### Week 6 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Gained a better understanding of real-world business processes and redesigned the API endpoints for the project.
+* Learned how to create tables, manage items, and query data in DynamoDB.
+* Learned how to write Lambda function code, configure IAM roles, and grant read and write permissions.
+* Successfully deployed a web application using CloudFront, S3, API Gateway, Lambda, and DynamoDB.
+* Understood the interaction between the frontend, backend, and database in a serverless architecture.
+* Gained practical experience in preparation for implementing the main project.

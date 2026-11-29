@@ -107,7 +107,7 @@ Những kiến thức này có thể được áp dụng vào các dự án Clou
 
 ### Hình minh họa
 
-![Quy trình CI/CD của AWS Amplify Hosting](../../../images/2-Proposal/SecureTable_Architecture.svg)
+![Quy trình CI/CD của AWS Amplify Hosting](../../../images/3-Blogs/3v1-amplify-cicd.jpg)
 
 Quy trình tự động build và triển khai ứng dụng từ Git Repository thông qua AWS Amplify Hosting.
 

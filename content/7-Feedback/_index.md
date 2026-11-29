@@ -1,47 +1,58 @@
 ---
-title: "Sharing and Feedback"
+title: "Feedback and Suggestions"
 date: 2024-01-01
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
+### General Evaluation
 
-> Here, you can freely share your personal opinions about your experience participating in the First Cloud AI Journey program. This will help the FCAJ team improve any shortcomings based on the following aspects:
+**1. Working Environment**
 
-### Overall Evaluation
+The working environment at FCAJ is friendly, open, and supportive of learning. The staff and members of the program are always willing to help whenever I encounter difficulties, even outside working hours. The comfortable workspace helps me stay focused while studying and working on my project. However, I would appreciate more networking activities to strengthen connections among members.
 
-**1. Working Environment**  
-The working environment is very friendly and open. FCAJ members are always willing to help whenever I encounter difficulties, even outside working hours. The workspace is tidy and comfortable, helping me focus better. However, I think it would be nice to have more social gatherings or team bonding activities to strengthen relationships.
+**2. Support from Mentors and the Admin Team**
 
-**2. Support from Mentor / Team Admin**  
-The mentor provides very detailed guidance, explains clearly when I don’t understand, and always encourages me to ask questions. The admin team supports administrative tasks, provides necessary documents, and creates favorable conditions for me to work effectively. I especially appreciate that the mentor allows me to try and solve problems myself instead of just giving the answer.
+The mentors are always willing to provide guidance, answer questions, and offer constructive feedback to help me improve my project. I am also encouraged to actively ask questions and explore new knowledge. In addition, the admin team provides helpful support with administrative procedures, learning materials, and program-related information, making the internship experience smoother.
 
-**3. Relevance of Work to Academic Major**  
-The tasks I was assigned align well with the knowledge I learned at university, while also introducing me to new areas I had never encountered before. This allowed me to both strengthen my foundational knowledge and gain practical skills.
+**3. Relevance of the Internship to My Major**
 
-**4. Learning & Skill Development Opportunities**  
-During the internship, I learned many new skills such as using project management tools, teamwork skills, and professional communication in a corporate environment. The mentor also shared valuable real-world experiences that helped me better plan my career path.
+The internship is closely related to my major in Information Security. I had the opportunity to apply my knowledge of security, authentication, and authorization when building systems on AWS. In addition, I expanded my knowledge of programming, cloud computing, and system architecture design. Working directly on a project helped me better understand how theoretical knowledge can be applied in practice.
 
-**5. Company Culture & Team Spirit**  
-The company culture is very positive: everyone respects each other, works seriously but still keeps things enjoyable. When there are urgent projects, everyone works together and supports one another regardless of their position. This made me feel like a real part of the team, even as an intern.
+**4. Learning Opportunities and Skill Development**
 
-**6. Internship Policies / Benefits**  
-The company provides an internship allowance and offers flexible working hours when needed. In addition, having the opportunity to join internal training sessions is a big plus.
+During the internship, I gained additional technical knowledge and developed essential workplace skills. I had the opportunity to improve my self-learning, technical research, problem-solving, task management, and presentation skills. The mentors' insights into professional experience and the IT job market also helped me develop a clearer direction for my future career.
 
----
+**5. Workplace Culture and Team Spirit**
+
+I appreciate the supportive attitude and mutual respect among members of the program. Everyone takes their work seriously while maintaining a friendly and comfortable atmosphere when communicating. Members are also willing to share their knowledge and experience whenever others encounter difficulties. This helped me adapt to the environment and feel like a part of the FCAJ community.
+
+**6. Policies and Conditions for Interns**
+
+The program provides a relatively clear learning roadmap, instructional materials, and practical requirements. I particularly appreciate the opportunities to attend technology events, participate in technical sharing sessions, and learn from the practical experience of professionals working in the industry.
 
 ### Additional Questions
-- What did you find **most satisfying** during your internship?  
-- What do you think the company **should improve** for future interns?  
-- If recommending to a friend, would you **suggest they intern here**? Why or why not?  
 
----
+**What were you most satisfied with during your internship?**
 
-### Suggestions & Expectations
-- Do you have any suggestions to improve the internship experience?  
-- Would you like to continue this program in the future?  
-- Any other comments (free sharing):
+- Having opportunities to attend technology events and gain practical knowledge from industry professionals.
+- Having clearly defined working hours, which helped me develop discipline and maintain a healthy work-life balance.
+- Not being required to work overtime.
+
+**What do you think the company should improve for future interns?**
+
+- I hope the program can organize more meetups or networking activities on a weekly or biweekly basis.
+- Since the evaluation criteria require interns to attend at least three events, I believe that organizing only three to four meetups throughout the 11-week internship is somewhat limited. Increasing the number of events would provide interns with more opportunities to learn, network, and arrange their schedules to participate.
+
+**Would you recommend this internship to your friends? Why?**
+
+- Yes. I believe this is a suitable environment for students to gain practical knowledge of cloud computing and develop professional working habits. In addition, the program provides opportunities for students to learn from experienced professionals, expand their technical knowledge, and gain a clearer understanding of their career direction.
+
+### Suggestions and Expectations
+
+I hope the First Cloud AI Journey program will continue to provide hands-on labs, feedback sessions with mentors, and technical topics with practical applications in real-world environments.
+
+In addition, I hope the program will organize more networking and experience-sharing activities so that interns can expand their knowledge, connect with the community, and develop their soft skills.
+
+Finally, I would like to express my gratitude to the mentors, FCAJ members, and the admin team for their dedicated guidance and support throughout my internship. The knowledge and experience I gained from this program will serve as a valuable foundation for my continued learning and personal development in the future.

@@ -1,9 +1,9 @@
 ---
 title: "Worklog Tuần 4"
 date: 2026-10-09
-weight: 1
+weight: 4
 chapter: false
-pre: " <b> 4. </b> "
+pre: " <b> 1.4. </b> "
 ---
 
 ### Mục tiêu tuần 4:
